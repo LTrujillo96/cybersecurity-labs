@@ -202,3 +202,17 @@ SOC Level 1             █████████░░░ ~75%
 🌐 [Portfolio](https://ltrujillo96.github.io) · 
 🔗 [TryHackMe Profile](https://tryhackme.com/p/luisvargas.truji) · 
 💼 [LinkedIn](https://linkedin.com/in/luistrujillocybersecurity)
+
+---
+
+## Detailed Writeups
+
+| # | Writeup | Techniques | Difficulty |
+|---|---------|-----------|-----------|
+| W01 | [Blue — EternalBlue CVE-2017-0144](./writeups/blue-eternalblue/) | SMB exploitation · Metasploit · hashdump · NTLM cracking | Easy |
+| W02 | [Vulnversity — File Upload + SUID PrivEsc](./writeups/vulnversity/) | Gobuster · .phtml bypass · systemctl SUID abuse | Easy |
+| W03 | [Kenobi — ProFTPd + NFS + PATH Hijacking](./writeups/kenobi/) | SMB enum · mod_copy exploit · NFS mount · PATH hijack | Easy |
+| W04 | [RootMe — PHP Bypass + Python SUID](./writeups/rootme/) | Extension fuzzing · reverse shell · GTFOBins | Easy |
+| W05 | [Web Hacking Series — SQLi · XSS · IDOR · LFI](./writeups/web-hacking-series/) | UNION attack · stored XSS · IDOR enum · log poisoning | Easy–Medium |
+| W06 | [Burp Suite Series — 5 Rooms](./writeups/burp-suite-series/) | Proxy · Repeater · Intruder · Extensions | Walkthrough |
+| W07 | [SOC L1 Operations — Alert Triage · SIEM · EDR](./writeups/soc-l1-operations/) | Splunk SPL · alert triage · EDR · incident reporting | Easy |
